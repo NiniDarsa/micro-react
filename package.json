@@ -1,0 +1,26 @@
+{
+  "name": "micro-reactjs",
+  "version": "1.0.0",
+  "description": "react-like framework",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NiniDarsa/micro-react.git"
+  },
+  "keywords": [
+    "Nano",
+    "micro-react",
+    "framework",
+    "micro-react-js"
+  ],
+  "author": "Nino Darsavelidze",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/NiniDarsa/micro-react/issues"
+  },
+  "homepage": "https://github.com/NiniDarsa/micro-react#readme"
+}
